@@ -1,0 +1,3 @@
+- 01-calculo-rt-pais: calculo naive Rt (= S0*R0) para o País com o SI/GT do Nishiura, 2020
+- 02-calculo-rt-sp: análise de sensibilidade, cálculo naive de Rt (= S0*R0), para o ESP com SI/GT do Nishiura, 2020 e da meta-análise de Madewell, 2023
+- 03-processando-dado-gen: processando dados genômicos

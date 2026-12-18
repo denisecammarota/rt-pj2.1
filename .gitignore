@@ -1,0 +1,15 @@
+# Excel files
+dado-gen.xlsx
+*.csv
+
+# Excel temporary lock files
+~$*.xlsx
+
+# R
+.RData
+.Rhistory
+.Rproj.user/
+.Renviron
+
+# Figures
+figs/
