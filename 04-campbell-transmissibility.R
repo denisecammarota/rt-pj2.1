@@ -75,3 +75,12 @@ output <- estimate_R(incid     = incid,
                      recon_opt = "match",
                      method    = "parametric_si",
                      config    = config)
+
+sem_ini <- 35
+res <- output$R %>%
+  transmute(DS_UF_SIGLA = 'SP',
+            t_start, t_end,
+            semana = sem_ini + ceiling(t_end / 7) - 1,
+            R      = `Mean(R)`,
+            R_lo   = `Quantile.0.025(R)`,
+            R_hi   = `Quantile.0.975(R)`)
