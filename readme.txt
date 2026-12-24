@@ -1,3 +1,4 @@
 - 01-calculo-rt-pais: calculo naive Rt (= S0*R0) para o País com o SI/GT do Nishiura, 2020
 - 02-calculo-rt-sp: análise de sensibilidade, cálculo naive de Rt (= S0*R0), para o ESP com SI/GT do Nishiura, 2020 e da meta-análise de Madewell, 2023
 - 03-processando-dado-gen: processando dados genômicos
+- 04_campbell_transmissibility: implementando (em desenvolvimento) modelo do paper 'Increased transmissibility and global spread of SARSCoV-2 variants of concern as at June 2021' de Campbell et al., 2021
